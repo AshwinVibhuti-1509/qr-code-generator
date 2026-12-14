@@ -1,106 +1,32 @@
-\# QR Code Generator
+# QR Code Generator
 
+**Create a customizable, downloadable QR code in a browser.**
 
+Python · Streamlit · qrcode · Pillow
 
-A simple Python web app that generates custom QR codes for any URL.
+[Open the hosted demo](https://aevum-qr-generator-1509.streamlit.app)
 
+## Create a code
 
+Enter a URL or other text, choose a filename, select the foreground and background colours, and pick a size. Generate a preview and download it as a PNG. Dark foregrounds on light backgrounds are generally easier to scan; verify the result with a scanner before sharing.
 
-\## Features
-
-
-
-\- Enter any URL
-
-\- Choose a custom file name
-
-\- Select QR code colour
-
-\- Select background colour
-
-\- Choose QR size
-
-\- Preview the QR code
-
-\- Download the QR code as a PNG file
-
-
-
-\## Tech Stack
-
-
-
-\- Python
-
-\- Streamlit
-
-\- qrcode
-
-\- Pillow
-
-
-
-\## How to Run Locally
-
-
-
-1\. Install the required libraries:
-
-
+## Run locally
 
 ```bash
-
-pip install -r requirements.txt
-
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
+Open the address displayed in the terminal.
 
+| File | Purpose |
+|---|---|
+| `app.py` | Streamlit interface and PNG generation |
+| `main.py` | Original Python entry point |
+| `requirements.txt` | Required libraries |
 
-2\. Run the Streamlit app:
+The app uses `qrcode` for encoding and Pillow for the generated image. It presents three size presets and named colour palettes.
 
+## Scope
 
-
-```bash
-
-streamlit run app.py
-
-```
-
-
-
-\## What I Learned
-
-
-
-\- How to use external Python libraries
-
-\- How to build a command-line QR generator
-
-\- How to convert a Python script into a web app using Streamlit
-
-\- How to generate and display images in a web app
-
-\- How to add download functionality
-
-\- How to structure a beginner-friendly Python project
-
-
-
-\## Future Improvements
-
-
-
-\- Add logo support inside the QR code
-
-\- Add more colour themes
-
-\- Add a poster generator
-
-\- Deploy the app online
-
-## Live Demo
-
-
-
-Try the app here: https://aevum-qr-generator-1509.streamlit.app
-
+The current UI checks that the input and filename are nonempty. It does not verify a URL's destination or safety, and no scan-compatibility test suite is claimed. Hosting availability and version parity should be verified before release. This repository documents a small, early Python web application.
