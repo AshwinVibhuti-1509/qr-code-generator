@@ -1,5 +1,7 @@
 # QR Code Generator
 
+![Decorative project illustration](docs/media/banner.svg)
+
 **Create a customizable, downloadable QR code in a browser.**
 
 Python · Streamlit · qrcode · Pillow
